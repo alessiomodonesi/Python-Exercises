@@ -1,6 +1,6 @@
 # v-envs
-ML/.venv_machine_learning
-OTHER/.venv_tensorflow
+ML/venv-machine-learning
+OTHER/venv-other
 
 # ros2
 browse.vc.db
