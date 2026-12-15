@@ -2,7 +2,7 @@
 
 Python exercises, university lab notebooks, and personal test projects.
 
-This README reflects the current repository structure (`41 directories, 94 files`).
+This README reflects the current repository structure.
 
 ## Repository Structure
 
@@ -10,7 +10,7 @@ This README reflects the current repository structure (`41 directories, 94 files
 
 Notebooks and exercises from BSc Artificial Intelligence courses.
 
-- `lab1` to `lab10`
+- `lab1` to `lab11`
 - Topics include:
   - AI fundamentals
   - Prolog exercises (`.swinb` notebooks)
@@ -27,9 +27,11 @@ Notebooks and exercises from BSc Artificial Intelligence courses.
 
 Notebooks from MSc Artificial Intelligence labs.
 
-- `lab1` — exercises and solutions.
-- `lab2` — lab notebook and partial solutions.
-- `lab3`, `lab4`, `lab5` — lab directories.
+- `lab1` — lab notebook, exercises, and solutions.
+- `lab2` — lab notebook and solutions.
+- `lab3` — lab notebook and solutions.
+- `lab4` — Bayesian networks learning notebook and solutions.
+- `lab5` — causality notebook.
 
 ### `ML`
 
@@ -37,7 +39,7 @@ Machine Learning lab materials.
 
 - `1. ML with coins File`
   - `lab1.ipynb`
-  - thinking sheets (PDF)
+  - thinking sheet (PDF)
 - `2. Linear Classification`
   - `lab2.ipynb`
   - `lab2_solution.ipynb`
@@ -47,25 +49,41 @@ Machine Learning lab materials.
   - `lab3_solution.ipynb`
   - `ccpp_Data_clean2018.csv`
   - thinking sheet (PDF)
+- `4. Regularization and Feature Selection`
+  - `lab4.ipynb`
+  - `kc_house_data/` with `kc_house_data_future.csv` and `kc_house_data_reduced.csv`
+  - thinking sheet (PDF)
+- `5. Neural Networks`
+  - `lab5.ipynb`
+  - `kc_house_data.csv`
+  - thinking sheet (PDF)
+- `6. CNN`
+  - `lab6.ipynb`
+  - thinking sheet (PDF)
+- `7. SVM`
+  - `lab7.ipynb`
+  - `lab7_solution.ipynb`
+  - thinking sheet (PDF)
 - `Other`
   - `Model Selection and Validation.ipynb`
   - `Simple Learning Example` with `example.ipynb`, `samples.csv`, and `target.csv`
+- Local virtual environment `venv-machine-learning` (ignored by Git).
 
 ### `OTHER`
 
 Personal projects and utility scripts.
 
 - `body_tracking`
-  - Real-time body posture and movement tracking script.
+  - Real-time body posture and movement tracking script (`body_tracking.py`).
 - `control_system`
   - Bode diagram plotting.
   - Continuous and discrete trajectory plotting.
   - 2D and 3D frequency response plots.
 - `digit_recognition`
   - Handwritten digit recognition project.
-  - Keras model (`model.keras`) and execution scripts.
+  - Keras model (`model.keras`), execution scripts, and documentation (`digit_recognition.md`).
 - `hand_tracking`
-  - Flask web app for real-time hand tracking.
+  - Flask web app for real-time hand tracking (`webapp.py`, `demo/hand_tracking.py`).
   - Frontend with HTML/CSS/JS.
 - `robot_controller`
   - ROS 2 package with nodes such as:
@@ -85,3 +103,4 @@ Personal projects and utility scripts.
     - `midi2gcode.py`
     - `pdf_to_images.py`
     - `trascrivi.py`
+- Local virtual environment `venv-other` (ignored by Git).
