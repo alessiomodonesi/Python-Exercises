@@ -31,7 +31,7 @@ Notebooks from MSc Artificial Intelligence labs.
 - `lab2` — lab notebook and solutions.
 - `lab3` — lab notebook and solutions.
 - `lab4` — Bayesian networks learning notebook and solutions.
-- `lab5` — causality notebook.
+- `lab5` — causality notebook and solutions.
 
 ### `ML`
 
